@@ -1,233 +1,235 @@
-<div align="center">
+\<!-- KESHAV KUMAR | GitHub Profile README -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,35:14213D,70:2563EB,100:7C3AED&text=KESHAV%20KUMAR&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=Building%20Ideas%20Into%20Applications&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Python+%26+Django+Developer;React+%26+REST+API+Developer;AI-Powered+Application+Builder;DSA+Problem+Solver;Always+Learning.+Always+Building." alt="Typing SVG" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,35:111C3A,70:2563EB,100:9333EA&text=KESHAV%20KUMAR&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=17&descAlignY=59&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:050816,35:111C3A,70:2563EB,100:9333EA\&text=KESHAV%20KUMAR\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST\&descSize=17\&descAlignY=59\&animation=fadeIn)" width="100%" />
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Python+%26+Django+Developer;React+%26+REST+API+Developer;AI-Powered+Application+Builder;DSA+Problem+Solver;Turning+Ideas+Into+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Python+%26+Django+Developer;React+%26+REST+API+Developer;AI-Powered+Application+Builder;DSA+Problem+Solver;Turning+Ideas+Into+Applications)." alt="Typing SVG" />
 
-<a href="https://github.com/keshav1511">
-<img src="https://img.shields.io/github/followers/keshav1511?label=Followers&style=for-the-badge&logo=github&color=2563eb" />
-</a>
-<a href="https://komarev.com/ghpvc/?username=keshav1511">
-<img src="https://komarev.com/ghpvc/?username=keshav1511&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
-</a>
+\<br/>\<br/>
 
-<br/><br/>
+\<a href="[https://github.com/keshav1511](https://github.com/keshav1511)">
+\<img src="[https://img.shields.io/github/followers/keshav1511?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB](https://img.shields.io/github/followers/keshav1511?style=for-the-badge\&logo=github\&label=FOLLOWERS\&color=2563EB)" />
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=keshav1511&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=keshav1511\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VIEWS)" />
 
-<a href="https://portfolio-liart-iota-l1hecn0ipj.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/keshav1511/">
-<img src="https://img.shields.io/badge/LEETCODE-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://linkedin.com/in/keshav-kumar-177651253">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<br/>\<br/>
 
-</div>
+\<a href="[https://portfolio-liart-iota-l1hecn0ipj.vercel.app](https://portfolio-liart-iota-l1hecn0ipj.vercel.app)">\<img src="[https://img.shields.io/badge/🌐%20PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge](https://img.shields.io/badge/🌐%20PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge)" />\</a>
+\<a href="[https://linkedin.com/in/keshav-kumar-177651253](https://linkedin.com/in/keshav-kumar-177651253)">\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
+\<a href="[https://leetcode.com/u/keshav1511/](https://leetcode.com/u/keshav1511/)">\<img src="[https://img.shields.io/badge/LEETCODE-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LEETCODE-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />\</a>
 
-01 — About Me
+\</div>
 
-<img align="right" width="250" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+---
 
-Hi! I'm Keshav Kumar, a developer passionate about building practical, scalable, and user-focused web applications.
+\<h2 align="center">👨‍💻 ABOUT ME\</h2>
 
-I primarily work with Python, Django, Django REST Framework, React, and SQL. I also enjoy exploring AI integration and developing applications that solve real-world problems.
+\<div align="center">
 
-🐍 Backend development with Python and Django.
+**Building applications. Solving problems. Exploring technology.**
 
-⚛️ Frontend development with React.
+\</div>
 
-🔗 Building and integrating REST APIs.
+Hi, I'm **Keshav Kumar**, a developer focused on building practical, scalable, and user-friendly full-stack applications.
 
-🤖 Developing AI-powered web applications.
+My primary development stack includes **Python, Django, Django REST Framework, React, and SQL**. I enjoy developing backend systems, integrating APIs, exploring AI capabilities, and converting ideas into working applications.
 
-🧠 Practicing DSA and problem-solving.
+- 🐍 Backend development with Python and Django.
+- ⚛️ Frontend development with React.
+- 🔗 REST API development and integration.
+- 🤖 AI-powered application development.
+- 🧠 Data Structures and Algorithms.
+- ☁️ Application deployment and production workflows.
 
-☁️ Deploying and maintaining full-stack applications.
+---
 
-<br clear="right"/>
+\<h2 align="center">⚡ TECHNICAL SKILLS\</h2>
 
-"Great software is built one problem, one solution, and one improvement at a time."
+\<h3 align="center">💻 PROGRAMMING LANGUAGES\</h3>
 
-02 — My Technology Universe
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,cpp,html,css\&theme=dark)" />
+\</div>
 
-<div align="center">
+\<h3 align="center">⚙️ BACKEND DEVELOPMENT\</h3>
 
-💻 Languages
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark](https://skillicons.dev/icons?i=django,postgres,mysql\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark" />
+**Python · Django · Django REST Framework · REST APIs · ORM · Authentication**
 
-⚙️ Backend & APIs
+\</div>
 
-<img src="https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark" />
+\<h3 align="center">⚛️ FRONTEND DEVELOPMENT\</h3>
 
-Python · Django · Django REST Framework · REST APIs · ORM · Authentication
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=react,html,css,js&theme=dark](https://skillicons.dev/icons?i=react,html,css,js\&theme=dark)" />
 
-⚛️ Frontend
+**React.js · JavaScript ES6+ · HTML5 · CSS3 · Axios · React Router**
 
-<img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark" />
+\</div>
 
-React · JavaScript ES6+ · HTML5 · CSS3 · Axios · React Router
+\<h3 align="center">🤖 AI & DATA ANALYSIS\</h3>
 
-🤖 AI & Data
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+**Gemini API · NumPy · Pandas · Matplotlib · AI Integration**
 
-Gemini API · NumPy · Pandas · Matplotlib · AI Integration
+\</div>
 
-☁️ DevOps & Tools
+\<h3 align="center">☁️ TOOLS & DEPLOYMENT\</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" />
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel\&theme=dark)" />
 
-Git · GitHub Actions · Render · Cloudinary · Gunicorn · WhiteNoise · PostgreSQL
+**Git · GitHub Actions · Render · Cloudinary · Gunicorn · WhiteNoise · PostgreSQL**
 
-</div>
+\</div>
 
-03 — Featured Projects
+---
 
-<div align="center">
+\<h2 align="center">🚀 FEATURED PROJECTS\</h2>
 
-🚀 01. ResumeCraft — AI Resume Builder
+\<h3>🤖 01. ResumeCraft — AI RESUME BUILDER\</h3>
 
-<a href="https://resumecraft-zkf4.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE%20APPLICATION-Open%20ResumeCraft-38BDF8?style=for-the-badge&logo=render&logoColor=white" />
-</a>
+\<div align="center">
 
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" />
+\<a href="[https://resumecraft-zkf4.onrender.com/](https://resumecraft-zkf4.onrender.com/)">
+\<img src="[https://img.shields.io/badge/🚀%20LIVE%20APPLICATION-OPEN%20RESUMECRAFT-2563EB?style=for-the-badge](https://img.shields.io/badge/🚀%20LIVE%20APPLICATION-OPEN%20RESUMECRAFT-2563EB?style=for-the-badge)" />
+\</a>
 
-</div>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square\&logo=cloudinary\&logoColor=white)" />
 
-An AI-powered resume builder designed to help users create professional resumes and improve their applications.
+\</div>
 
-AI-generated professional summaries using Gemini API.
+An AI-powered resume builder that helps users create professional resumes and improve their job applications.
 
-ATS analysis and job-description matching.
+- Developed secure authentication and resume management functionality.
+- Implemented five professional resume templates and PDF generation.
+- Integrated Gemini API for AI-generated summaries, ATS analysis, and job-description matching.
+- Configured PostgreSQL, Cloudinary, Gunicorn, and production deployment.
+- Implemented GitHub Actions CI for automated testing and verification.
 
-Five professional resume templates.
+**🔗 Live:** [https://resumecraft-zkf4.onrender.com/](https://resumecraft-zkf4.onrender.com/)
 
-Resume editing, authentication, and PDF generation.
+---
 
-PostgreSQL database and Cloudinary media storage.
+\<h3>🛒 02. E-COMMERCE WEB APPLICATION\</h3>
 
-Production deployment with GitHub Actions CI.
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/DRF-A30000?style=flat-square\&logo=django\&logoColor=white)" />
 
-Live: https://resumecraft-zkf4.onrender.com/
+- Developed a full-stack e-commerce application.
+- Implemented product and user management.
+- Built shopping cart and order functionality.
+- Handled frontend-backend integration and database operations.
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:38BDF8,100:7C3AED" width="80%" />
-</div>
+---
 
-🛒 02. E-Commerce Web Application
+\<h3>🧡 03. SHOPOSPHERE — E-COMMERCE FRONTEND\</h3>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" />
+\<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" />
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Axios-671DDF?style=flat-square&logo=axios&logoColor=white](https://img.shields.io/badge/Axios-671DDF?style=flat-square\&logo=axios\&logoColor=white)" />
 
-Developed a full-stack e-commerce application.
+- Developed reusable React components.
+- Implemented product listing, cart, and user management interfaces.
+- Integrated frontend components with backend APIs.
 
-Implemented product and user management.
+---
 
-Built shopping cart and order functionality.
+\<h3>🍬 04. SWEET SHOP MANAGEMENT SYSTEM\</h3>
 
-Handled frontend-backend integration and database operations.
+\<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" />
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
 
-🧡 03. Shoposphere — E-Commerce Frontend
+- Developed a web application for sweet shop operations.
+- Worked on frontend functionality and application integration.
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Axios-671DDF?style=flat-square&logo=axios&logoColor=white" />
+**🔗 Live:** [https://sweet-shop-management-ebon.vercel.app/](https://sweet-shop-management-ebon.vercel.app/)
 
-Developed reusable React components.
+---
 
-Implemented product listing, cart, and user management interfaces.
+\<h2 align="center">🧠 DATA STRUCTURES & ALGORITHMS\</h2>
 
-Integrated frontend components with backend APIs.
+\<div align="center">
 
-🍬 04. Sweet Shop Management System
+\<a href="[https://leetcode.com/u/keshav1511/](https://leetcode.com/u/keshav1511/)">
+\<img src="[https://leetcard.jacoblin.cool/keshav1511?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/keshav1511?theme=dark\&font=Fira%20Code\&ext=heatmap)" width="90%" />
+\</a>
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+**PROBLEM-SOLVING TOPICS**
 
-A web application for sweet shop operations, with a focus on frontend functionality and application integration.
+`Arrays` · `Strings` · `Hashing` · `Two Pointers` · `Sliding Window` · `Recursion` · `Backtracking` · `Binary Search` · `Linked Lists` · `Trees` · `Stacks & Queues`
 
-Live: https://sweet-shop-management-ebon.vercel.app/
+\</div>
 
-04 — DSA & Problem Solving
+---
 
-<div align="center">
+\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
 
-<a href="https://leetcode.com/u/keshav1511/">
-<img src="https://leetcard.jacoblin.cool/keshav1511?theme=dark&font=Fira%20Code&ext=heatmap" width="90%" />
-</a>
+\<div align="center">
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=keshav1511&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=7C3AED&text_color=E2E8F0&rank_icon=github](https://github-readme-stats.vercel.app/api?username=keshav1511\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=38BDF8\&icon_color=7C3AED\&text_color=E2E8F0\&rank_icon=github)" />
 
-Core topics I practice:
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=keshav1511&theme=tokyonight&hide_border=true&background=050816&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=keshav1511\&theme=tokyonight\&hide_border=true\&background=050816\&ring=38BDF8\&fire=7C3AED\&currStreakLabel=38BDF8)" />
 
-Arrays · Strings · Hashing · Two Pointers · Sliding Window · Recursion · Backtracking · Binary Search · Linked Lists · Trees · Stacks & Queues
+\<br/>\<br/>
 
-05 — GitHub Analytics
+\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=keshav1511&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=keshav1511\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=38BDF8\&text_color=E2E8F0)" />
 
-<div align="center">
+\<br/>\<br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=keshav1511&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=7C3AED&text_color=E2E8F0&rank_icon=github" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=keshav1511&bg_color=050816&color=38BDF8&line=7C3AED&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=keshav1511\&bg_color=050816\&color=38BDF8\&line=7C3AED\&point=FFFFFF\&area=true\&hide_border=true)" width="98%" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=keshav1511&theme=tokyonight&hide_border=true&background=050816&ring=38BDF8&fire=7C3AED&currStreakLabel=38BDF8" />
+\</div>
 
-<br/><br/>
+---
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keshav1511&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=E2E8F0" />
+\<h2 align="center">📚 CURRENTLY EXPLORING\</h2>
 
-<br/><br/>
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=keshav1511&bg_color=050816&color=38BDF8&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="98%" />
+\<img src="[https://img.shields.io/badge/Advanced%20Django-Learning-092E20?style=for-the-badge&logo=django](https://img.shields.io/badge/Advanced%20Django-Learning-092E20?style=for-the-badge\&logo=django)" />
+\<img src="[https://img.shields.io/badge/React%20Architecture-Exploring-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React%20Architecture-Exploring-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/TypeScript-Learning-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Learning-3178C6?style=for-the-badge\&logo=typescript)" />
+\<img src="[https://img.shields.io/badge/Machine%20Learning-Exploring-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Exploring-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LangChain%20%26%20LangGraph-Exploring-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain%20%26%20LangGraph-Exploring-1C3C3C?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/System%20Design-Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/System%20Design-Learning-7C3AED?style=for-the-badge)" />
 
-</div>
+\</div>
 
-06 — Currently Exploring
+---
 
-<div align="center">
+\<h2 align="center">🌐 LET'S CONNECT\</h2>
 
-<img src="https://img.shields.io/badge/Advanced%20Django-Learning-092E20?style=for-the-badge&logo=django" />
-<img src="https://img.shields.io/badge/React%20Architecture-Exploring-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-Learning-3178C6?style=for-the-badge&logo=typescript" />
-<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain%20%26%20LangGraph-Exploring-1C3C3C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/System%20Design-Learning-7C3AED?style=for-the-badge" />
+\<div align="center">
 
-</div>
+\<a href="[https://linkedin.com/in/keshav-kumar-177651253](https://linkedin.com/in/keshav-kumar-177651253)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
 
-07 — Let's Connect
+\<a href="[https://leetcode.com/u/keshav1511/](https://leetcode.com/u/keshav1511/)">
+\<img src="[https://img.shields.io/badge/LEETCODE-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LEETCODE-My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+\</a>
 
-<div align="center">
+\<a href="[https://portfolio-liart-iota-l1hecn0ipj.vercel.app](https://portfolio-liart-iota-l1hecn0ipj.vercel.app)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
 
-<a href="https://linkedin.com/in/keshav-kumar-177651253">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="mailto\:keshav15118225\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-Let](https://img.shields.io/badge/EMAIL-Let)'s%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> \</a>
 
-<a href="https://leetcode.com/u/keshav1511/">
-<img src="https://img.shields.io/badge/LeetCode-Solve%20Together-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
+\<br/>\<br/>
 
-<a href="https://portfolio-liart-iota-l1hecn0ipj.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+**💙 THANKS FOR VISITING MY PROFILE!**
 
-<a href="mailto:keshav15118225@gmail.com">
-<img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+*Code. Learn. Build. Repeat.*
 
-<br/><br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:2563EB,100:050816&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:9333EA,50:2563EB,100:050816\&height=130\&section=footer)" width="100%" />
 
-💙 Thanks for visiting!
-
-Code. Learn. Build. Repeat.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:050816&height=110&section=footer" width="100%" />
-
-</div>
+\</div>
